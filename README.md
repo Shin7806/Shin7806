@@ -1,139 +1,191 @@
-<h1 align="center">Hi, I'm Dhruv Poddar 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Product Designer • UI/UX Designer • Graphic Designer
-</h3>
+# Dhruv Poddar
 
-<p align="center">
-Designing thoughtful digital products through product thinking, visual design, scalable systems, and AI-assisted workflows.
+### Product Designer • UI/UX Designer • Graphic Designer
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1200&color=111111&center=true&vCenter=true&width=650&lines=Designing+Thoughtful+Digital+Products;Product+Designer;UI%2FUX+Designer;Graphic+Designer;Learning+Front-End+Development;Building+with+AI-Assisted+Workflows" />
+
+<p>
+Building thoughtful digital experiences through product thinking, visual design, scalable systems and AI-assisted workflows.
 </p>
 
-<p align="center">
-📍 Bengaluru, India
+<p>
+
+📍 Bengaluru, India • Open to Remote • Open to Hybrid
+
 </p>
 
----
+<a href="https://dhruvpoddar.is-a.dev">
+Portfolio
+</a>
+•
+<a href="https://www.behance.net/shinchangfx">
+Behance
+</a>
+•
+<a href="https://github.com/Shin7806">
+GitHub
+</a>
+•
+<a href="mailto:dhruvp0629@gmail.com">
+Email
+</a>
 
-## About Me
-
-I'm a Product Designer passionate about transforming complex ideas into intuitive digital experiences.
-
-My work combines product strategy, UX thinking, interface design, branding, and front-end awareness to create products that are useful, scalable, and implementation-ready.
-
-Alongside design, I'm expanding my development skills to better bridge the gap between design intent and production-ready interfaces.
-
----
-
-## Currently Focusing On
-
-- 🧠 Product Design
-- 🎨 UI/UX Design
-- ✨ Graphic & Brand Identity Design
-- 📐 Design Systems
-- 🤖 AI-assisted Design Workflows
-- 💻 Front-End Development (HTML • CSS • JavaScript)
+</div>
 
 ---
 
-## Featured Projects
+# About Me
 
-### 🧠 NeuroTwin
-AI-powered productivity companion exploring contextual intelligence, behavioral awareness, and digital memory through product design.
+I'm a **Product Designer** passionate about turning ideas into intuitive digital experiences.
 
-🔗 https://www.behance.net/gallery/251900711/NeuroTwin-Product-Design-Case-Study
+My work combines:
 
----
+- Product Thinking
+- UI/UX Design
+- Graphic Design
+- Design Systems
+- AI-assisted Workflows
+- Front-end Awareness
 
-### 🌉 SkillBridge
-A full-stack peer-to-peer learning platform connecting learners through structured skill exchange.
-
-🔗 https://skill-bridge-shin7806s-projects.vercel.app/
-
----
-
-### 🎨 LogoFolio 2025
-A curated collection of branding, typography, and visual identity explorations.
-
-🔗 https://www.behance.net/gallery/240883105/LogoFolio-2025-Collection-I
+I'm currently expanding my front-end skills to better bridge the gap between design and implementation.
 
 ---
 
-### 📄 Interactive Resume
-A responsive web-based resume built with React, TypeScript and Vite.
+# Currently Building
 
-🔗 https://dhruvpoddar.is-a.dev/
+🧠 NeuroTwin
+
+AI-powered Personal Intelligence Platform
+
+🌉 SkillBridge
+
+Full-stack Peer-to-Peer Learning Platform
+
+🎨 LogoFolio 2025
+
+Brand Identity Collection
+
+📄 Interactive Resume
+
+Web-based Resume Experience
 
 ---
 
-## Design Philosophy
+# Design Philosophy
 
-I believe great digital products come from understanding people, thinking in systems, and designing with clarity.
-
-I enjoy solving problems where strategy, usability, aesthetics, and technology intersect.
+> Great products emerge from understanding people,
+> thinking in systems,
+> and designing with clarity.
 
 ---
 
-## Tech Stack
+# Tech Stack
 
 ### Design
 
-- Figma
-- Adobe Photoshop
-- Adobe Illustrator
+<p>
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai"/>
+
+</p>
 
 ### Development
 
-- HTML
-- CSS
-- JavaScript
-- React
-- TypeScript
-- Vite
-- Git & GitHub
+<p>
 
-### Workflow
+<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,vite,git,github"/>
 
-- Product Thinking
-- Wireframing
-- User Flows
-- Information Architecture
-- Design Systems
-- AI-assisted Research
-- AI-assisted Ideation
-- AI-assisted UX Writing
-- AI-assisted Design Critique
+</p>
 
 ---
 
-## Currently Learning
-
-- Advanced Product Design
-- Front-End Engineering
-- React Ecosystem
-- Design Engineering
-- Modern Design Systems
-
----
-
-## Let's Connect
-
-🌐 Portfolio  
-https://dhruvpoddar.is-a.dev/
-
-🎨 Behance  
-https://www.behance.net/shinchangfx
-
-💻 GitHub  
-https://github.com/Shin7806
-
-📸 Instagram  
-https://www.instagram.com/_shinchan_op/
-
-📧 Email  
-dhruvp0629@gmail.com
-
----
+# GitHub Analytics
 
 <p align="center">
-Building thoughtful digital experiences, one product at a time.
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shin7806&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shin7806&layout=compact&hide_border=true"/>
+
 </p>
+
+---
+
+# Activity Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shin7806&hide_border=true"/>
+
+</p>
+
+---
+
+# Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/Shin7806/Shin7806/output/github-contribution-grid-snake.svg"/>
+
+</p>
+
+---
+
+# Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| 🧠 NeuroTwin | AI-powered productivity companion exploring behavioral awareness and contextual intelligence. |
+| 🌉 SkillBridge | Full-stack peer-to-peer learning platform built around product thinking. |
+| 🎨 LogoFolio 2025 | Branding and visual identity exploration. |
+| 📄 Interactive Resume | Responsive resume website built with React & TypeScript. |
+
+---
+
+# Currently Learning
+
+- Product Design
+- Design Systems
+- React Ecosystem
+- Front-End Engineering
+- AI-assisted Design
+
+---
+
+# Connect
+
+<p>
+
+<a href="https://dhruvpoddar.is-a.dev">
+🌐 Portfolio
+</a>
+
+<br>
+
+<a href="https://www.behance.net/shinchangfx">
+🎨 Behance
+</a>
+
+<br>
+
+<a href="https://github.com/Shin7806">
+💻 GitHub
+</a>
+
+<br>
+
+<a href="mailto:dhruvp0629@gmail.com">
+📧 Email
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+*"Designing products that people enjoy using — not just interfaces that look good."*
+
+</div>
