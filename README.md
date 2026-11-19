@@ -1,191 +1,102 @@
 <div align="center">
 
-# Dhruv Poddar
+# Hi, I'm Dhruv 👋
 
-### Product Designer • UI/UX Designer • Graphic Designer
+**Product Designer who ships.** UI/UX, brand identity, and the front-end to bring it to life.
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1200&color=111111&center=true&vCenter=true&width=650&lines=Designing+Thoughtful+Digital+Products;Product+Designer;UI%2FUX+Designer;Graphic+Designer;Learning+Front-End+Development;Building+with+AI-Assisted+Workflows" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=F5B301&center=true&vCenter=true&width=520&lines=Designing+thoughtful+digital+products;Building+them+with+React+%2B+TypeScript;Thinking+in+systems%2C+not+screens" alt="Designing thoughtful digital products" />
 
-<p>
-Building thoughtful digital experiences through product thinking, visual design, scalable systems and AI-assisted workflows.
-</p>
+📍 Bengaluru, India · Open to remote and hybrid roles
 
-<p>
-
-📍 Bengaluru, India • Open to Remote • Open to Hybrid
-
-</p>
-
-<a href="https://dhruvpoddar.is-a.dev">
-Portfolio
-</a>
-•
-<a href="https://www.behance.net/shinchangfx">
-Behance
-</a>
-•
-<a href="https://github.com/Shin7806">
-GitHub
-</a>
-•
-<a href="mailto:dhruvp0629@gmail.com">
-Email
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-dhruvpoddar.is--a.dev-F5B301?style=flat-square&logo=googlechrome&logoColor=white)](https://dhruvpoddar.is-a.dev)
+[![Behance](https://img.shields.io/badge/Behance-shinchangfx-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/shinchangfx)
+[![Email](https://img.shields.io/badge/Email-dhruvp0629%40gmail.com-45D6BF?style=flat-square&logo=gmail&logoColor=white)](mailto:dhruvp0629@gmail.com)
 
 </div>
 
 ---
 
-# About Me
+### About me
 
-I'm a **Product Designer** passionate about turning ideas into intuitive digital experiences.
+I design products end to end: from understanding the problem, to the flows and the visual system, to working code. I care about clarity, accessibility and details that make an interface feel calm to use.
 
-My work combines:
-
-- Product Thinking
-- UI/UX Design
-- Graphic Design
-- Design Systems
-- AI-assisted Workflows
-- Front-end Awareness
-
-I'm currently expanding my front-end skills to better bridge the gap between design and implementation.
+- 🎨 **Design:** product thinking, UI/UX, design systems, brand identity
+- 💻 **Build:** React, TypeScript, Tailwind, Supabase
+- 🤖 **Workflow:** AI-assisted design and development
+- 🌱 **Learning:** front-end engineering in depth, motion design
 
 ---
 
-# Currently Building
+### Featured work
 
-🧠 NeuroTwin
+<table>
+<tr>
+<td width="50%" valign="top">
 
-AI-powered Personal Intelligence Platform
+#### 🌉 [SkillBridge](https://github.com/Shin7806/SkillBridge)
+A free peer-to-peer skill exchange: teach what you know, learn what you don't. Two-way matching, private chat, timezone-aware sessions and database-enforced security.
 
-🌉 SkillBridge
+`React` `TypeScript` `Supabase` `Tailwind`
+[Live site →](https://skill-bridge-shin7806s-projects.vercel.app)
 
-Full-stack Peer-to-Peer Learning Platform
+</td>
+<td width="50%" valign="top">
 
-🎨 LogoFolio 2025
+#### 🧠 NeuroTwin
+An AI-powered personal intelligence platform exploring behavioural awareness and contextual help.
 
-Brand Identity Collection
+`AI` `Product design` · *in progress*
 
-📄 Interactive Resume
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Web-based Resume Experience
+#### 🎨 [LogoFolio 2025](https://www.behance.net/shinchangfx)
+A collection of brand identities and logo systems.
+
+`Branding` `Illustrator` `Photoshop`
+
+</td>
+<td width="50%" valign="top">
+
+#### 📄 Interactive Resume
+A responsive, web-based resume.
+
+`React` `TypeScript`
+
+</td>
+</tr>
+</table>
 
 ---
 
-# Design Philosophy
-
-> Great products emerge from understanding people,
-> thinking in systems,
-> and designing with clarity.
-
----
-
-# Tech Stack
-
-### Design
+### Tools
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=figma,ps,ai"/>
-
-</p>
-
-### Development
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,vite,git,github"/>
-
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop, Illustrator" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,supabase,git&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, Vite, Supabase, Git" />
 </p>
 
 ---
 
-# GitHub Analytics
+### GitHub at a glance
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shin7806&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shin7806&layout=compact&hide_border=true"/>
-
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Shin7806&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent&title_color=F5B301&icon_color=45D6BF&text_color=9DA3AB" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shin7806&layout=compact&hide_border=true&theme=transparent&title_color=F5B301&text_color=9DA3AB" alt="Top languages" />
 </p>
 
----
-
-# Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shin7806&hide_border=true"/>
-
-</p>
-
----
-
-# Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Shin7806/Shin7806/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-# Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🧠 NeuroTwin | AI-powered productivity companion exploring behavioral awareness and contextual intelligence. |
-| 🌉 SkillBridge | Full-stack peer-to-peer learning platform built around product thinking. |
-| 🎨 LogoFolio 2025 | Branding and visual identity exploration. |
-| 📄 Interactive Resume | Responsive resume website built with React & TypeScript. |
-
----
-
-# Currently Learning
-
-- Product Design
-- Design Systems
-- React Ecosystem
-- Front-End Engineering
-- AI-assisted Design
-
----
-
-# Connect
-
-<p>
-
-<a href="https://dhruvpoddar.is-a.dev">
-🌐 Portfolio
-</a>
-
-<br>
-
-<a href="https://www.behance.net/shinchangfx">
-🎨 Behance
-</a>
-
-<br>
-
-<a href="https://github.com/Shin7806">
-💻 GitHub
-</a>
-
-<br>
-
-<a href="mailto:dhruvp0629@gmail.com">
-📧 Email
-</a>
-
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shin7806/Shin7806/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Shin7806/Shin7806/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+</picture>
 
 ---
 
 <div align="center">
 
-*"Designing products that people enjoy using — not just interfaces that look good."*
+*Designing products people enjoy using, not just interfaces that look good.*
 
 </div>
