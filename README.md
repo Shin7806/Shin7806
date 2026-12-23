@@ -72,14 +72,14 @@ A private library for video links. Mark the exact second that matters, then sear
 </td>
 <td width="50%" valign="top">
 
-<a href="https://skill-bridge-shin7806s-projects.vercel.app/"><img src="assets/skillbridge.jpg" alt="SkillBridge" /></a>
+<a href="https://the-skillbridge.vercel.app/"><img src="assets/skillbridge.jpg" alt="SkillBridge" /></a>
 
 #### [SkillBridge](https://github.com/Shin7806/SkillBridge)
 A free peer-to-peer skill exchange: teach what you know, learn what you don't. Two-way matching, private chat and timezone-aware sessions.
 
 `React` `TypeScript` `Supabase` `Tailwind`
 
-[Live app](https://skill-bridge-shin7806s-projects.vercel.app/) · [Code](https://github.com/Shin7806/SkillBridge) · [Case study](https://dhruvpoddar.is-a.dev/work/skillbridge)
+[Live app](https://the-skillbridge.vercel.app/) · [Code](https://github.com/Shin7806/SkillBridge) · [Case study](https://dhruvpoddar.is-a.dev/work/skillbridge)
 
 </td>
 </tr>
