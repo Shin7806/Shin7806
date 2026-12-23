@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Dhruv 👋
+# Hi, I'm Dhruv Poddar👋
 
 **Product designer and creative developer.** I design digital products and write the code that ships them.
 
